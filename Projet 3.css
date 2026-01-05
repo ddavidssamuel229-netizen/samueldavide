@@ -1,0 +1,131 @@
+/* Projet 3.css - Custom Color Theme with White Background */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #1A1C1E; /* Dark gray text for contrast on white background */
+    background-color: #FFFFFF; /* White background */
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: rgba(176, 129, 74, 0.1); /* Subtle brown overlay for nav */
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #B0814A; /* Brown border */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: #B0814A; /* Brown links */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #B0814A;
+    color: #FFFFFF; /* White text on brown hover */
+    transform: scale(1.05);
+}
+
+/* Heading Styles */
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #B0814A; /* Brown for headings */
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    font-family: 'Georgia', serif;
+    border-bottom: 3px solid #B0814A;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #B0814A; /* Dark gray for sub-headings */
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #B0814A; /* Brown accent */
+    padding-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Paragraph Styles */
+p {
+    font-size: 1.1em;
+    color: #1A1C1E; /* Dark gray text */
+    margin-bottom: 20px;
+    text-align: justify;
+    background-color: rgba(176, 129, 74, 0.05); /* Very subtle brown overlay */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #B0814A; /* Brown accent */
+}
+
+/* Image Styles */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid #B0814A; /* Brown frame */
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    p {
+        font-size: 1em;
+        padding: 10px;
+    }
+    
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
